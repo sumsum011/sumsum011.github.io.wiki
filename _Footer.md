@@ -1,0 +1,1 @@
+![alt="Arka plan resmi"](OIP.jpg)
